@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  color-scheme: dark;
+  background: #0b0e13;
+}
+
+.katex {
+  font-size: 1.05em;
+}
